@@ -1,0 +1,17 @@
+name: Popover behavior issue
+description: Report reproducible fictional preview behavior
+title: "[Popover] "
+body:
+  - type: textarea
+    id: state
+    attributes:
+      label: Mode, invented plate, actions and viewport
+      description: Do not include personal information.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Expected and actual native state or receipt
+    validations:
+      required: true
