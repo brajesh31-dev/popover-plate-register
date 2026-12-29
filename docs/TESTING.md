@@ -1,0 +1,3 @@
+# Verification
+
+Node fixture independently covers144 finite applied/preview/mode/outcome transitions,60 changed commits,216 two-preview state combinations and malformed domain. Hosted browser navigates actual home and checks native target attributes, real open flags, beforetoggle/toggle counts, keyboard Enter/Escape, outside click/touch auto dismissal/manual persistence, explicit close focus, actual preview and applied SVG coordinates/colors, Undo/Reset, viewport bounds, all routes/custom404, no page errors and first-party GET only. Eight journeys at four widths and two motion preferences. Pages requires verified source/browser; CodeQL full JS extraction and Actions. Hosted outcomes pending.
