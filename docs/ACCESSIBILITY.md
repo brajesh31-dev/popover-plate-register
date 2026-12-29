@@ -1,0 +1,3 @@
+# Accessibility
+
+Native button target attributes invoke actual popovers; sections have visible headings and label references. Native select has visible label. No forced focus trap or aria-modal. Explicit Close and Commit buttons restore corresponding opener focus following native toggle; implicit light-dismiss focus is browser-defined. Outside remains usable by design. State and event receipts and preview/applied names provide text alongside SVG. Focus outlines remain visible, buttons readable, overflow scroll bounded. Chrome fixture checks keyboard and touch; no general assistive technology conformance claim.
